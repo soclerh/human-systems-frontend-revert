@@ -16,7 +16,7 @@ interface Testimonial {
 export default function InfiniteTestimonials() {
   const testimonials: Testimonial[] = [
     {
-      img: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600",
+      img: "/lelia.jpeg",
       role: "Directrice chez Esprit Famille",
       name: "Leila Mely",
       company: "Esprit Famille",
